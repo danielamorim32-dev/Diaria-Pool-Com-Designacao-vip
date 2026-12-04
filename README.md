@@ -1,21 +1,3 @@
-.imp{background:linear-gradient(160deg,#0f5566,#0b3d4b);border-radius:10px;padding:16px 14px;margin-bottom:14px;text-align:center;color:#fff}
-.imp h2{color:#fff;font-size:17px;margin:0 0 2px;font-weight:700}
-.imp .sub{font-size:12px;opacity:.9;margin:0 0 12px}
-.mem{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#eaf4fd;color:#1d3f66;border-radius:8px;padding:8px 12px;max-width:460px;margin:0 auto 12px;text-align:left}
-.mem b{font-size:13px}
-.mem small{display:block;color:#5a7290;font-size:12px}
-.ok{background:#dbeafe;color:#1d4ed8;border-radius:12px;padding:2px 10px;font-size:12px;font-weight:bold;white-space:nowrap}
-.drop{max-width:460px;margin:0 auto;padding:14px 12px;background:#fff;border:2px dashed #b9c3cc;border-radius:10px;color:#1b2a3a;text-align:center}
-.drop.over{border-color:#0f7b8a;background:#eef9fb}
-.drop svg{width:44px;height:44px;display:block;margin:0 auto}
-.drop-t{font-weight:bold;font-size:14px;margin-top:4px}
-.drop-s{color:#8a96a3;font-size:12px;margin:2px 0 8px}
-.btn{background:#1b2a4a;color:#fff;border:0;border-radius:6px;padding:7px 16px;font-size:13px;cursor:pointer}
-.drop-h{color:#9aa5b1;font-size:11px;margin-top:8px}
-.res{max-width:900px;margin:0 auto 14px;text-align:left;background:#fff;border-radius:8px;padding:12px;box-shadow:0 1px 2px rgba(0,0,0,.08);color:#222}
-.res h3{font-size:15px;margin:0 0 8px}
-.res-err{max-width:900px;margin:0 auto 14px;color:#a61b1b;background:#fff;border-radius:8px;padding:10px 12px}
-</style></head><body>
 <header><h1>Diária Pool – Classificação e Alertas</h1></header>
 <main>
 <section class="imp">
