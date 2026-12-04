@@ -1,27 +1,3 @@
-<lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-body{font-family:Arial,Helvetica,sans-serif;margin:0;background:#f5f6f8;color:#222}
-header{background:#1f3a5f;color:#fff;padding:14px 20px}
-header h1{margin:0;font-size:20px}
-main{padding:16px 20px}
-.drop{border:2px dashed #9aa5b1;border-radius:8px;padding:14px;background:#fff;text-align:center;margin-bottom:14px}
-.drop label{color:#1f3a5f;text-decoration:underline;cursor:pointer}
-.cards{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px}
-.card{background:#fff;border-radius:8px;padding:12px 16px;min-width:180px;box-shadow:0 1px 2px rgba(0,0,0,.08)}
-.card b{display:block;font-size:20px;margin-top:4px}
-.filters{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
-select,input{padding:6px 8px;border:1px solid #bbb;border-radius:4px}
-table{border-collapse:collapse;width:100%;background:#fff;font-size:13px}
-th,td{border-bottom:1px solid #e3e6ea;padding:6px 8px;text-align:left}
-th{background:#eef1f5;position:sticky;top:0}
-.num{text-align:right;white-space:nowrap}
-.neg{color:#a61b1b}
-.linha-alerta td{background:#fdf1f1}
-.tag{display:inline-block;padding:2px 6px;border-radius:4px;background:#e8eef7;font-size:12px}
-.tag.al{background:#f6c9c9}
-.wrap{max-height:460px;overflow:auto;border-radius:8px}
-h2{font-size:16px;margin:18px 0 8px}
-details{background:#fff;padding:8px 12px;border-radius:8px;margin-bottom:14px}
-
 .imp{background:linear-gradient(160deg,#0f5566,#0b3d4b);border-radius:10px;padding:16px 14px;margin-bottom:14px;text-align:center;color:#fff}
 .imp h2{color:#fff;font-size:17px;margin:0 0 2px;font-weight:700}
 .imp .sub{font-size:12px;opacity:.9;margin:0 0 12px}
