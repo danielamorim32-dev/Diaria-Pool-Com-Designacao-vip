@@ -1,5 +1,4 @@
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Diária Pool – Classificação e Alertas</title>
 <style>
 body{font-family:Arial,Helvetica,sans-serif;margin:0;background:#f5f6f8;color:#222}
 header{background:#1f3a5f;color:#fff;padding:14px 20px}
