@@ -140,9 +140,12 @@ function lerLinhas(linhas){
   const idx={}; let cab=-1;
   for (let i=0;i<linhas.length;i++){
     const h = linhas[i].map(x=>norm(x).replace(/[^A-Z0-9 ]/g,' ').replace(/\s+/g,' ').trim());
-    if (h.includes('COD DEB') && h.includes('VALOR')){ cab=i; h.forEach((x,j)=>{ if(!(x in idx)) idx[x]=j; }); break; }
+    if (h.some(x=>x.startsWith('COD DEB')) && h.includes('VALOR')){ /* v15: aceita 'Cod. Debito/Credito' */ cab=i; h.forEach((x,j)=>{ if(!(x in idx)) idx[x]=j; }); break; }
   }
   if (cab<0) return {itens:[], ignorados:0};
+  /* v15: alias do codigo e descricao sem titulo (coluna logo depois do codigo) */
+  const kCod=Object.keys(idx).find(k=>k.startsWith('COD DEB'));
+  if (kCod){ idx['COD DEB']=idx[kCod]; if (idx['DESCRICAO']===undefined) idx['DESCRICAO']=idx[kCod]+1; }
   let empresa='';
   for (let i=0;i<cab;i++){ for (const c of linhas[i]){ const t=String(c||'').trim(); if (/^\d+\s*-\s*\S/.test(t)){ empresa=t.replace(/\s+/g,' '); break; } } if (empresa) break; }
   const g=(r,k)=> idx[k]!==undefined ? String(r[idx[k]]??'').trim() : '';
@@ -207,7 +210,7 @@ async function lerXLSX(buf){
       cells.push({rn, c:colIdx(cm[1]), v});
     }
   }
-  const cab = cells.find(x=>typeof x.v==='string' && hdrNorm(x.v)==='COD DEB');
+  const cab = cells.find(x=>typeof x.v==='string' && hdrNorm(x.v).startsWith('COD DEB')); /* v15 */
   if (!cab) return {itens:[], ignorados:0, empresa:''};
   const colDe = nome => { const x=cells.find(y=>y.rn===cab.rn && typeof y.v==='string' && hdrNorm(y.v)===nome); return x?x.c:-1; };
   const colData=colDe('DATA'), colHora=colDe('HORA');
