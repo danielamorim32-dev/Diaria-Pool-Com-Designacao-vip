@@ -345,7 +345,8 @@ $('file').addEventListener('change',ev=>{ ev.target.value=''; });
 async function iniciar(){
   let atual = await lerTudo();
   if (!atual.length && !localStorage.getItem('diaria_pool_limpo')){ await gravar(SEED.map(l=>({...l,chave:chaveDe(l)}))); atual = await lerTudo(); }
-  const sem = atual.filter(l=>!l.empresa);
+  const sem = atual.[diaria_pool_app_v15 (1).html](https://github.com/user-attachments/files/36391098/diaria_pool_app_v15.1.html)
+filter(l=>!l.empresa);
   if (sem.length){ const apagar=sem.map(l=>l.chave); sem.forEach(l=>{l.empresa='18 - PIAZZA DIROMA HOTEIS LTDA'; l.chave=chaveDe(l);});
     const db=await abrirDB(); await new Promise(res=>{const t=db.transaction(STORE,'readwrite'); apagar.forEach(k=>t.objectStore(STORE).delete(k)); sem.forEach(l=>t.objectStore(STORE).put(l)); t.oncomplete=()=>{db.close();res()};}); atual=await lerTudo(); }
   dados = atual; render();
